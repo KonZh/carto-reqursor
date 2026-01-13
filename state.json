@@ -1,0 +1,631 @@
+[
+  {
+    "IP": "192.33.4.12",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294919815036600,
+      "Completed": 1768294923816399400,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2001:dcd:2::9",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295076388259700,
+      "Completed": 1768295080389624300,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "192.31.80.30",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295177792043400,
+      "Completed": 1768295181792529200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "199.19.53.1",
+    "LastQName": "tldp.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295214905948800,
+      "Completed": 1768295218907733900,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "199.19.54.1",
+    "LastQName": "tldp.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295219917281000,
+      "Completed": 1768295223918451100,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2a0e:dc0:5:c9f4::",
+    "LastQName": "c.ns.random.re.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295220355542400,
+      "Completed": 1768295224355752700,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "192.5.6.30",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294088297383500,
+      "Completed": 1768294092298165200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "194.146.106.46",
+    "LastQName": "a.ns.random.re.",
+    "LastQType": 28,
+    "DoQ": {
+      "Initiated": 1768295225147229900,
+      "Completed": 1768295229148432900,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2001:dcd:3::9",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295081404962900,
+      "Completed": 1768295085405943800,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "185.10.11.11",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295158712040900,
+      "Completed": 1768295159298834300,
+      "Status": "success",
+      "LastResponse": 1768295188614031900,
+      "EarlyDataOK": true,
+      "EarlyTried": true,
+      "NoResponse": 0,
+      "LastRTT": 290103900,
+      "Timeouts": 0,
+      "Successes": 5
+    }
+  },
+  {
+    "IP": "199.19.57.1",
+    "LastQName": "eu.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295233666803100,
+      "Completed": 1768295237667188900,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "139.99.155.59",
+    "LastQName": "eu.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295233756129300,
+      "Completed": 1768295234108328500,
+      "Status": "success",
+      "LastResponse": 1768295239773168400,
+      "EarlyDataOK": true,
+      "EarlyTried": true,
+      "NoResponse": 0,
+      "LastRTT": 173506000,
+      "Timeouts": 0,
+      "Successes": 3
+    }
+  },
+  {
+    "IP": "199.249.112.1",
+    "LastQName": "eu.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295239483441000,
+      "Completed": 1768295243484552600,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "192.33.14.30",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295191256235900,
+      "Completed": 1768295195257314600,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "156.154.174.82",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294928855785300,
+      "Completed": 1768294932856206300,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2610:a1:1075::1:82",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295091343841100,
+      "Completed": 1768295095344050700,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "37.209.194.9",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295091344549600,
+      "Completed": 1768295095345063000,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "156.154.173.82",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294919903097600,
+      "Completed": 1768294923904725300,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "37.209.192.9",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295091343841100,
+      "Completed": 1768295095345063000,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "199.19.56.1",
+    "LastQName": "tldp.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295224922877800,
+      "Completed": 1768295228923287200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2610:a1:1074::1:82",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295087407248000,
+      "Completed": 1768295091408731400,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2001:67c:28cc::11",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294103520724700,
+      "Completed": 1768294107521513500,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "198.41.0.4",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294088207404900,
+      "Completed": 1768294092208509200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2610:a1:1076::1:82",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295091343841100,
+      "Completed": 1768295095344050700,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "37.209.196.9",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295091344549600,
+      "Completed": 1768295095345640400,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "195.206.121.11",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294088439521900,
+      "Completed": 1768294092440419300,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "192.203.230.10",
+    "LastQName": "eu.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294912255925200,
+      "Completed": 1768294916258706700,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2001:41d0:800:1d83::",
+    "LastQName": "c.ns.random.re.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295215174077900,
+      "Completed": 1768295219174347100,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "45.91.93.106",
+    "LastQName": "tldp.org.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295225431241000,
+      "Completed": 1768295229431452200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "192.12.94.30",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294934801839200,
+      "Completed": 1768294938803897900,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "199.7.91.13",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294928814489500,
+      "Completed": 1768294932816395400,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "192.26.92.30",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295173053622000,
+      "Completed": 1768295177055020300,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "194.0.36.1",
+    "LastQName": "c.ns.random.re.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295215087145800,
+      "Completed": 1768295219087788800,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "194.0.9.1",
+    "LastQName": "c.ns.random.re.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295220091756800,
+      "Completed": 1768295224092205000,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "156.154.172.82",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294912298970900,
+      "Completed": 1768294916302288200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "199.9.14.201",
+    "LastQName": "one.com.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768294934508008700,
+      "Completed": 1768294938509447200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  },
+  {
+    "IP": "2001:dcd:1::9",
+    "LastQName": "one.one.",
+    "LastQType": 1,
+    "DoQ": {
+      "Initiated": 1768295071385861500,
+      "Completed": 1768295075386541200,
+      "Status": "fail",
+      "LastResponse": -6795364578871345152,
+      "EarlyDataOK": false,
+      "EarlyTried": false,
+      "NoResponse": 0,
+      "LastRTT": 0,
+      "Timeouts": 0,
+      "Successes": 0
+    }
+  }
+]
