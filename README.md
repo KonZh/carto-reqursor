@@ -1,4 +1,4 @@
-# CartoReQursor
+﻿# CartoReQursor
 
 ## 简介
 
@@ -49,6 +49,42 @@ CartoReQursor 是一个实验性的递归解析器原型，实现了 RFC 9539（
 
 - pkg/util/log.go
   - 日志输出
+
+## 系统架构
+
+模块分层：
+
+- Client UDP Listener（cmd/resolver）
+  - 接收客户端 Do53/UDP 查询
+  - 将查询交给递归引擎
+
+- Recursive Engine（pkg/recursive）
+  - 迭代解析逻辑（root -> TLD -> authoritative）
+  - 按权威 IP 做 DoQ/Do53 决策
+  - 处理回退与结果合并
+
+- Transport Layer（pkg/transport）
+  - Do53：UDP/53 明文查询
+  - DoQ：QUIC/853 加密查询（ALPN=doq，空 SNI）
+
+- State Manager（pkg/state）
+  - RFC9539 状态机与计时器
+  - DoQ/Do53 outstanding 队列
+
+- Persistence（pkg/state/persist.go）
+  - 保存 DoQ 成功/失败状态，用于 damping/persistence
+
+数据流（简化）：
+
+```
+Client UDP Query
+    -> Recursive Engine
+        -> State Decision (per authoritative IP)
+            -> DoQ (QUIC/853)  [opportunistic]
+            -> Do53 (UDP/53)   [fallback/parallel]
+        <- Response (first valid wins)
+    <- Client UDP Response
+```
 
 ## 编译与运行
 
@@ -141,43 +177,4 @@ dig @127.0.0.1 -p 5300 one.one A
 
 ## 许可与用途
 
-本项目为实验性原型，用于研究 RFC9539 递归解析器行为。请勿直接用于生产环境。
-
-
-## ??????
-
-?????????
-
-- Client UDP Listener?cmd/resolver?
-  - ????????Do53/UDP?
-  - ????????
-
-- Recursive Engine?pkg/recursive?
-  - ???????root -> TLD -> authoritative?
-  - ? IP ??????
-  - ?? Do53 / DoQ ?????
-
-- Transport Layer?pkg/transport?
-  - Do53?UDP/53 ????
-  - DoQ?QUIC/853 ?????ALPN=doq?? SNI?
-
-- State Manager?pkg/state?
-  - RFC9539 ???
-  - persistence / damping / timeout ???
-  - DoQ/Do53 outstanding ??
-
-- Persistence?pkg/state/persist.go?
-  - ?? DoQ ??/?????? damp/persist
-
-????????
-
-```
-Client UDP Query
-    -> Recursive Engine
-        -> State Decision (per authoritative IP)
-            -> DoQ (QUIC/853)  [opportunistic]
-            -> Do53 (UDP/53)   [fallback/parallel]
-        <- Response (first valid wins)
-    <- Client UDP Response
-```
-
+本项目为实验性原型，用于研究 RFC9539 递归解析器行为。请勿直接用于生产环境。
